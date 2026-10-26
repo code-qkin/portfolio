@@ -4,10 +4,10 @@ import Footer from './components/Footer.vue'
 </script>
 
 <template>
-  <div class="min-h-screen flex flex-col">
+  <div class="min-h-screen flex flex-col bg-background text-on-background selection:bg-black selection:text-white dark:selection:bg-white dark:selection:text-black">
     <NavBar />
     
-    <main class="flex-grow pt-[160px] md:pt-[240px]">
+    <main class="flex-grow pt-28 md:pt-36">
       <router-view />
     </main>
 
@@ -16,5 +16,8 @@ import Footer from './components/Footer.vue'
 </template>
 
 <style>
-/* Any global transitions or styles could go here if needed */
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
 </style>

@@ -1,77 +1,114 @@
 <template>
-  <div class="pb-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
-    <!-- Hero Section: Intro (No Image) -->
-    <section class="mb-16 md:mb-24 pt-12 md:pt-24">
+  <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto pb-24">
+    <!-- Hero / Introduction -->
+    <section class="mb-16 md:mb-20">
       <div class="max-w-4xl">
-        <span class="font-label-caps text-label-caps text-outline mb-4 block uppercase tracking-widest">Introduction</span>
-        <h1 class="font-display-xl text-display-xl-mobile md:text-display-xl mb-8">Designing digital<br>experiences with<br>architectural precision.</h1>
-        <p class="font-body-lg text-body-lg text-secondary mb-6">
-          I am Abubakr, a passionate full-stack developer dedicated to building scalable, high-performance web applications. My journey in software engineering revolves around creating robust backend architectures and bridging them with incredibly fast, intuitive user interfaces.
-        </p>
-        <p class="font-body-lg text-body-lg text-secondary">
-          Whether I'm developing complex real-time transit systems like CampusGo, engineering secure e-commerce platforms like TechMart, or architecting responsive local business solutions like FaroukTechWorld, I leverage modern stacks—including React, Vue, Next.js, Laravel, and Firebase/Supabase—to solve real-world problems. I believe in writing clean code, crafting seamless user experiences, and building software that scales.
-        </p>
-      </div>
-    </section>
-
-    <!-- Availability Banner -->
-    <section class="mb-16 md:mb-24">
-      <div class="bg-surface-container-low p-8 md:p-12 border border-outline-variant/30 hover:bg-surface-container transition-colors duration-200 rounded-md inline-block min-w-[300px]">
-        <span class="font-label-caps text-label-caps text-outline mb-2 block">Status</span>
-        <div class="flex items-center gap-3">
-          <div class="w-3 h-3 rounded-full bg-[#0055FF] animate-pulse"></div>
-          <h4 class="font-headline-md text-headline-md m-0">Accepting Projects</h4>
+        <div class="inline-flex items-center gap-2 font-label-caps text-xs uppercase tracking-widest text-[#76777B] mb-4">
+          <span>About Me</span>
+          <span>·</span>
+          <span>Full-Stack Engineer</span>
+        </div>
+        <h1 class="font-display-xl-mobile md:font-display-xl text-3xl md:text-5xl font-bold tracking-tight text-[#0F1115] dark:text-white leading-[1.15] mb-8">
+          Designing and scaling web systems with architectural precision.
+        </h1>
+        
+        <div class="space-y-6 text-base md:text-lg text-[#5D5E60] leading-relaxed">
+          <p>
+            I am <span class="text-[#0F1115] dark:text-white font-semibold">Abubakr</span>, a full-stack software engineer dedicated to building scalable, resilient, and high-performance digital products. My engineering background bridges robust backend architectures with lightning-fast, reactive user interfaces.
+          </p>
+          <p>
+            Over the course of my work, I've architected high-concurrency transit applications like <strong class="text-[#0F1115] dark:text-white">CampusGo</strong>, automated commercial repair portals like <strong class="text-[#0F1115] dark:text-white">FaroukTechWorld</strong>, and engineered type-safe e-commerce solutions with <strong class="text-[#0F1115] dark:text-white">TechMart</strong>. I leverage modern enterprise stacks—including React, Vue 3, Next.js, Laravel, Firebase, and Supabase—to solve real-world logistical and business bottlenecks.
+          </p>
+          <p>
+            My approach is grounded in clean code principles: clear data ownership, minimal runtime overhead, defensive error boundaries, and interfaces that feel effortless to navigate.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- Services & Skills -->
-    <section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-section-gap">
-      <div class="md:col-span-4">
-        <h2 class="font-headline-lg text-headline-lg mb-8 sticky top-32">Capabilities</h2>
+    <!-- Status & Availability Card -->
+    <section class="mb-20">
+      <div class="bg-[#0F1115] text-white p-6 md:p-10 border border-white/10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div>
+          <span class="font-label-caps text-xs uppercase tracking-wider text-[#0055FF] block mb-2 font-semibold">Current Availability</span>
+          <div class="flex items-center gap-3">
+            <span class="relative flex h-3 w-3">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#0055FF] opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-3 w-3 bg-[#0055FF]"></span>
+            </span>
+            <h2 class="text-xl md:text-2xl font-bold tracking-tight">Accepting New Projects & Contracts</h2>
+          </div>
+          <p class="text-white/60 text-sm mt-2 max-w-xl">
+            Available for full-stack development, frontend architecture, and technical consulting.
+          </p>
+        </div>
+        <div class="flex items-center gap-4">
+          <router-link to="/contact" class="font-label-caps text-xs uppercase tracking-wider font-semibold bg-[#0055FF] text-white px-6 py-3.5 hover:bg-blue-600 transition-colors">
+            Get In Touch
+          </router-link>
+          <a href="https://wa.me/2349013545717" target="_blank" class="font-label-caps text-xs uppercase tracking-wider font-semibold border border-white/20 text-white px-6 py-3.5 hover:bg-white/10 transition-colors">
+            WhatsApp
+          </a>
+        </div>
       </div>
-      <div class="md:col-span-8">
-        <div class="border-t border-outline-variant/30 py-8 flex flex-col md:flex-row gap-8">
-          <div class="md:w-1/3">
-            <h3 class="font-headline-md text-headline-md">Architecture</h3>
-          </div>
-          <div class="md:w-2/3">
-            <p class="font-body-md text-body-md text-secondary mb-4">Designing robust system foundations and data flows before writing the first line of code.</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">Tech Stack Planning</span>
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">API Design</span>
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">Database Schema</span>
-            </div>
-          </div>
-        </div>
-        <div class="border-t border-outline-variant/30 py-8 flex flex-col md:flex-row gap-8">
-          <div class="md:w-1/3">
-            <h3 class="font-headline-md text-headline-md">Frontend</h3>
-          </div>
-          <div class="md:w-2/3">
-            <p class="font-body-md text-body-md text-secondary mb-4">Building responsive, type-safe user interfaces with modern frameworks and utility-first CSS.</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">React</span>
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">Vue</span>
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">Next.js</span>
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">Tailwind CSS</span>
-            </div>
+    </section>
+
+    <!-- Technical Capabilities Grid -->
+    <section class="mb-24">
+      <div class="mb-10 pb-4 border-b border-black/10 dark:border-white/10">
+        <span class="font-label-caps text-xs uppercase tracking-widest text-[#76777B] block mb-1">Expertise</span>
+        <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-[#0F1115] dark:text-white">Technical Capabilities</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div v-for="cat in skillsData" :key="cat.category" class="bg-[#FBF8FF] dark:bg-white/5 border border-black/10 dark:border-white/10 p-6 md:p-8">
+          <h3 class="text-lg font-bold text-[#0F1115] dark:text-white mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#0055FF]"></span>
+            <span>{{ cat.category }}</span>
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span 
+              v-for="skill in cat.skills" 
+              :key="skill"
+              class="px-3 py-1.5 border border-black/10 dark:border-white/15 bg-black/5 dark:bg-white/5 font-label-caps text-xs text-[#0F1115] dark:text-white rounded-sm"
+            >
+              {{ skill }}
+            </span>
           </div>
         </div>
-        <div class="border-t border-outline-variant/30 py-8 border-b flex flex-col md:flex-row gap-8">
-          <div class="md:w-1/3">
-            <h3 class="font-headline-md text-headline-md">Backend</h3>
-          </div>
-          <div class="md:w-2/3">
-            <p class="font-body-md text-body-md text-secondary mb-4">Engineering secure, high-performance server-side logic and scalable databases.</p>
-            <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">Node.js</span>
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">Laravel</span>
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">Firebase</span>
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">Supabase</span>
-              <span class="px-3 py-1 border border-outline-variant/50 font-label-caps text-label-caps rounded-sm">PostgreSQL</span>
-            </div>
-          </div>
+      </div>
+    </section>
+
+    <!-- Engineering Principles -->
+    <section class="mb-24">
+      <div class="mb-10 pb-4 border-b border-black/10 dark:border-white/10">
+        <span class="font-label-caps text-xs uppercase tracking-widest text-[#76777B] block mb-1">Methodology</span>
+        <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-[#0F1115] dark:text-white">How I Build Software</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="border border-black/10 dark:border-white/10 p-6 bg-[#F4F2FD] dark:bg-white/5">
+          <span class="text-xs font-label-caps text-[#0055FF] font-bold block mb-2">01 / ARCHITECTURE</span>
+          <h4 class="text-lg font-bold text-[#0F1115] dark:text-white mb-2">Decoupled & Scalable</h4>
+          <p class="text-sm text-[#5D5E60] leading-relaxed">
+            Planning schemas, API contracts, and state boundaries before writing features. Making sure systems can grow without messy rewrites.
+          </p>
+        </div>
+
+        <div class="border border-black/10 dark:border-white/10 p-6 bg-[#F4F2FD] dark:bg-white/5">
+          <span class="text-xs font-label-caps text-[#0055FF] font-bold block mb-2">02 / PERFORMANCE</span>
+          <h4 class="text-lg font-bold text-[#0F1115] dark:text-white mb-2">Sub-Second Interactions</h4>
+          <p class="text-sm text-[#5D5E60] leading-relaxed">
+            Aggressive bundle tree-shaking, responsive asset caching, and optimistic UI updates to ensure apps feel instant on any connection.
+          </p>
+        </div>
+
+        <div class="border border-black/10 dark:border-white/10 p-6 bg-[#F4F2FD] dark:bg-white/5">
+          <span class="text-xs font-label-caps text-[#0055FF] font-bold block mb-2">03 / MAINTAINABILITY</span>
+          <h4 class="text-lg font-bold text-[#0F1115] dark:text-white mb-2">Clean, Documented Code</h4>
+          <p class="text-sm text-[#5D5E60] leading-relaxed">
+            Writing strictly typed TypeScript, modular components, and comprehensive commit histories so teams can collaborate without friction.
+          </p>
         </div>
       </div>
     </section>
@@ -79,4 +116,5 @@
 </template>
 
 <script setup>
+import { skillsData } from '../data/projects'
 </script>
