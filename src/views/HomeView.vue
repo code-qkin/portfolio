@@ -18,8 +18,8 @@
           Architecting digital systems with performance, precision & scale.
         </h1>
 
-        <p class="font-body-lg text-lg md:text-xl text-[#5D5E60] leading-relaxed max-w-3xl mb-8">
-          I'm <span class="text-[#0F1115] dark:text-white font-semibold">Abubakr</span>, a Full-Stack Software Engineer building high-performance web applications with React, Next.js, Vue, Laravel, Firebase, and Supabase. Dedicated to clean architecture and intuitive user experiences.
+        <p class="font-body-lg text-lg md:text-xl text-[#5D5E60] leading-relaxed max-w-2xl mb-8">
+          I'm <span class="text-[#0F1115] dark:text-white font-semibold">Abubakr</span>, a Full-Stack Software Engineer building scalable, high-performance web applications—from clean database architectures and secure APIs to fast, intuitive user interfaces.
         </p>
 
         <!-- CTA Action Buttons -->
@@ -44,7 +44,7 @@
       <!-- Quick Metrics Ribbon -->
       <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mt-16 pt-10 border-t border-black/10 dark:border-white/10">
         <div>
-          <div class="text-3xl md:text-4xl font-bold tracking-tight text-[#0F1115] dark:text-white">5+</div>
+          <div class="text-3xl md:text-4xl font-bold tracking-tight text-[#0F1115] dark:text-white">{{ projects.length }}+</div>
           <div class="text-xs font-label-caps uppercase tracking-wider text-[#76777B] mt-1">Shipped Production Systems</div>
         </div>
         <div>
@@ -215,7 +215,7 @@
           </div>
 
           <div class="mt-6 flex items-center justify-between pt-4 border-t border-white/10 relative z-10">
-            <span class="text-xs text-white/50 font-label-caps">Role: Frontend Architect</span>
+            <span class="text-xs text-white/50 font-label-caps">Role: Full-Stack Engineer</span>
             <router-link to="/work/farouktechworld" class="text-xs font-label-caps uppercase tracking-wider text-white hover:text-green-400 flex items-center gap-1">
               <span>Read Case Study</span>
               <span class="material-symbols-outlined text-sm">arrow_forward</span>

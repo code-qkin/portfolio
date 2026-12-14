@@ -49,11 +49,11 @@
             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out opacity-90 group-hover:opacity-100"
           />
           <div v-else class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#0F1115] to-[#1A1C20]">
-            <span class="text-xs font-label-caps text-[#0055FF] uppercase tracking-widest mb-2">E-Commerce & BaaS</span>
+            <span class="text-xs font-label-caps text-[#0055FF] uppercase tracking-widest mb-2">{{ project.category }}</span>
             <h3 class="text-3xl md:text-4xl font-black text-white/20 tracking-tighter uppercase group-hover:text-white/40 transition-colors">
               {{ project.title }}
             </h3>
-            <span class="text-xs text-white/50 font-label-caps mt-3">TypeScript · Supabase · PostgreSQL</span>
+            <span class="text-xs text-white/50 font-label-caps mt-3">{{ project.techStack.slice(0, 3).join(' · ') }}</span>
           </div>
 
           <!-- Badges Overlay -->
@@ -137,19 +137,19 @@
 import { ref, computed } from 'vue'
 import { projects } from '../data/projects'
 
-const filterTabs = ['All', 'Full-Stack', 'Commercial', 'Web3 / FinTech']
+const filterTabs = ['All', 'Full-Stack', 'Commercial', 'Web3 / AI']
 const activeTab = ref('All')
 
 const filteredProjects = computed(() => {
   if (activeTab.value === 'All') return projects
   if (activeTab.value === 'Full-Stack') {
-    return projects.filter(p => p.category.includes('Full-Stack') || p.category.includes('Transit') || p.slug === 'techmart')
+    return projects.filter(p => p.category.includes('Full-Stack') || p.category.includes('E-Commerce'))
   }
   if (activeTab.value === 'Commercial') {
-    return projects.filter(p => p.category.includes('Commercial') || p.category.includes('Community'))
+    return projects.filter(p => p.category.includes('Commercial') || p.category.includes('Community') || p.category.includes('Discovery'))
   }
-  if (activeTab.value === 'Web3 / FinTech') {
-    return projects.filter(p => p.category.includes('FinTech') || p.slug === 'suriname-bitcoin')
+  if (activeTab.value === 'Web3 / AI') {
+    return projects.filter(p => p.category.includes('Web3') || p.category.includes('FinTech') || p.category.includes('AI'))
   }
   return projects
 })
