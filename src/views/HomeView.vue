@@ -42,14 +42,10 @@
       </div>
 
       <!-- Quick Metrics Ribbon -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mt-16 pt-10 border-t border-black/10 dark:border-white/10">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-16 pt-10 border-t border-black/10 dark:border-white/10">
         <div>
           <div class="text-3xl md:text-4xl font-bold tracking-tight text-[#0F1115] dark:text-white">{{ projects.length }}+</div>
           <div class="text-xs font-label-caps uppercase tracking-wider text-[#76777B] mt-1">Shipped Production Systems</div>
-        </div>
-        <div>
-          <div class="text-3xl md:text-4xl font-bold tracking-tight text-[#0F1115] dark:text-white">&lt;50ms</div>
-          <div class="text-xs font-label-caps uppercase tracking-wider text-[#76777B] mt-1">Optimized UI Response Target</div>
         </div>
         <div>
           <div class="text-3xl md:text-4xl font-bold tracking-tight text-[#0F1115] dark:text-white">100%</div>
