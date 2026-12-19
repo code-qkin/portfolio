@@ -21,7 +21,6 @@ export const projects = [
     role: 'Full-Stack Developer',
     year: '2026',
     featured: true,
-    link: 'https://campusgo-black.vercel.app/',
     images: ['/campusgo.png', '/campusgo1.png']
   },
   {
@@ -118,7 +117,6 @@ export const projects = [
     role: 'Full-Stack Engineer',
     year: '2025 - Present',
     featured: true,
-    link: 'https://farouktechworld.vercel.app/',
     images: ['/farouktechworld.png', '/farouktechworld2.png', '/farouktechworld3.png']
   },
   {
@@ -167,7 +165,6 @@ export const projects = [
     role: 'Lead Developer',
     year: '2025',
     featured: false,
-    link: 'https://camsphere.vercel.app/',
     images: ['/campulse.png', '/campulse1.png', '/campulse2.png']
   },
   {
@@ -192,7 +189,6 @@ export const projects = [
     role: 'Frontend Developer',
     year: '2026',
     featured: false,
-    link: 'https://www.surinamebitcoin.finance',
     images: ['/surinamebitcoin.png']
   }
 ];

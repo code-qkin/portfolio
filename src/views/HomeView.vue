@@ -83,6 +83,9 @@
                 <span>Live App</span>
                 <span class="material-symbols-outlined text-sm">arrow_outward</span>
               </a>
+              <span v-else class="text-xs font-label-caps uppercase tracking-wider text-white/50">
+                Private Architecture
+              </span>
             </div>
             <h3 class="text-2xl md:text-3xl font-bold tracking-tight mb-2 group-hover:text-blue-400 transition-colors">
               CampusGo
@@ -193,10 +196,9 @@
               <span class="font-label-caps text-xs uppercase tracking-wider text-green-400 bg-green-400/10 px-2.5 py-1 border border-green-400/20">
                 Commercial Portal · Instant Quotes
               </span>
-              <a href="https://farouktechworld.vercel.app/" target="_blank" class="text-xs font-label-caps uppercase tracking-wider text-white/70 hover:text-white flex items-center gap-1">
-                <span>Live Site</span>
-                <span class="material-symbols-outlined text-sm">arrow_outward</span>
-              </a>
+              <span class="text-xs font-label-caps uppercase tracking-wider text-white/50">
+                Private Architecture
+              </span>
             </div>
             <h3 class="text-2xl md:text-3xl font-bold tracking-tight mb-2 group-hover:text-green-400 transition-colors">
               FaroukTechWorld
@@ -265,6 +267,9 @@
                 <span>Visit Live</span>
                 <span class="material-symbols-outlined text-xs">arrow_outward</span>
               </a>
+              <span v-else class="text-xs font-label-caps text-[#76777B]">
+                Private Architecture
+              </span>
             </div>
           </div>
         </div>

@@ -85,8 +85,8 @@
               <span>Visit Live Website</span>
               <span class="material-symbols-outlined text-sm">open_in_new</span>
             </a>
-            <span v-else class="text-xs font-label-caps text-[#76777B] italic">
-              Private Corporate Deployment
+            <span v-else class="text-xs font-label-caps text-[#76777B]">
+              Private Architecture
             </span>
           </div>
         </div>
